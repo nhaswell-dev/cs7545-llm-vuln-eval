@@ -6,6 +6,10 @@ Do large language models actually detect vulnerabilities, or do they guess "vuln
 
 ## Results
 
+![Function-level versus pair-wise accuracy](figures/cs7545_accuracy.png)
+
+![CWE naming accuracy](figures/cs7545_cwe.png)
+
 100 pairs, 400 evaluation records (200 per model).
 
 | Metric | Claude | GPT |
